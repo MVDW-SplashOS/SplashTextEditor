@@ -7,5 +7,8 @@ install -v -D -m755 target/release/splash-text-editor /usr/bin/splash-text-edito
 install -v -D -m644 data/com.splashos.TextEditor.desktop /usr/share/applications/com.splashos.TextEditor.desktop
 install -v -D -m644 data/com.splashos.TextEditor.svg /usr/share/icons/hicolor/scalable/apps/com.splashos.TextEditor.svg
 
+# an older cache would hide the icon
+gtk4-update-icon-cache -qtf /usr/share/icons/hicolor
+
 # the file types it opens
 update-desktop-database -q /usr/share/applications
