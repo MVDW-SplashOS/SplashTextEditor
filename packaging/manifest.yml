@@ -1,0 +1,9 @@
+# Basic package metadata
+package: "Splash_text_editor"
+version: "0.1.0"
+
+# Build information
+build:
+  1:
+    script: "splash_text_editor.sh"
+    patch: false

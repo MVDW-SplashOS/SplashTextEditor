@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=Text Editor
+Comment=Edit text files
+Exec=splash-text-editor %U
+Icon=com.splashos.TextEditor
+Terminal=false
+Categories=GTK;Utility;TextEditor;
+Keywords=write;notepad;code;plain text;markdown;
+MimeType=text/plain;text/markdown;text/x-csrc;text/x-python;text/x-rust;application/json;application/xml;application/x-shellscript;application/toml;application/yaml;
+StartupNotify=true
