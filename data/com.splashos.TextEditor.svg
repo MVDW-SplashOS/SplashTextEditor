@@ -1,13 +1,22 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
-  <defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#dfe6f2"/></linearGradient></defs>
-  <rect x="8" y="10" width="112" height="112" rx="26" fill="#000" opacity=".18"/>
-  <rect x="8" y="8" width="112" height="112" rx="26" fill="url(#g)"/>
-  <rect x="8.75" y="8.75" width="110.5" height="110.5" rx="25.25" fill="none" stroke="#fff" stroke-opacity=".22" stroke-width="1.5"/>
-  <rect x="30" y="34" width="46" height="6" rx="3" fill="#16233f" opacity="1"/>
-  <rect x="30" y="47" width="66" height="6" rx="3" fill="#16233f" opacity="0.75"/>
-  <rect x="30" y="60" width="58" height="6" rx="3" fill="#16233f" opacity="0.75"/>
-  <rect x="30" y="73" width="40" height="6" rx="3" fill="#16233f" opacity="0.75"/>
-  <rect x="30" y="86" width="52" height="6" rx="3" fill="#16233f" opacity="0.75"/>
-  <path d="M73 93l27-35 9 7-27 35-12 5z" fill="#ffb43c"/>
-  <path d="M73 93l9 7-12 5z" fill="#16233f"/>
+  <!-- Text Editor: a sheet and a pencil, in the style of Surf's icon -->
+  <defs>
+    <radialGradient id="g1" gradientUnits="userSpaceOnUse" cx="18" cy="22" r="122"><stop offset="0" stop-color="#ffdc7a"/><stop offset="1" stop-color="#f58a12"/></radialGradient>
+    <linearGradient id="g2" gradientUnits="userSpaceOnUse" x1="35.2" y1="35.2" x2="97.6" y2="97.6"><stop offset="0" stop-color="#ee7f0a" stop-opacity="1"/><stop offset="1" stop-color="#ffbe4a" stop-opacity="1"/></linearGradient>
+    <filter id="g3" color-interpolation-filters="sRGB" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur in="SourceAlpha" stdDeviation="2.4"/><feOffset dx="-1" dy="1.5" result="o"/><feFlood flood-color="#6a2c00" flood-opacity="0.25"/><feComposite in2="o" operator="in"/><feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    <linearGradient id="g4" gradientUnits="userSpaceOnUse" x1="16" y1="83.2" x2="97.6" y2="30.4"><stop offset="0" stop-color="#fff4d6" stop-opacity="0.25"/><stop offset="1" stop-color="#fff4d6" stop-opacity="0.95"/></linearGradient>
+    <radialGradient id="g5" gradientUnits="userSpaceOnUse" cx="46" cy="36" r="84"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#ffe2b4"/></radialGradient>
+    <filter id="g6" color-interpolation-filters="sRGB" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur in="SourceAlpha" stdDeviation="2.8"/><feOffset dx="-1.5" dy="2.5" result="o"/><feFlood flood-color="#6a2c00" flood-opacity="0.38"/><feComposite in2="o" operator="in"/><feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    <filter id="g7" color-interpolation-filters="sRGB" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur in="SourceAlpha" stdDeviation="2"/><feOffset dx="-1.5" dy="2" result="o"/><feFlood flood-color="#6a2c00" flood-opacity="0.42"/><feComposite in2="o" operator="in"/><feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    <linearGradient id="g8" gradientUnits="userSpaceOnUse" x1="-6.5" y1="0" x2="6.5" y2="0"><stop offset="0" stop-color="#6fb9fd" stop-opacity="1"/><stop offset="1" stop-color="#1372ee" stop-opacity="1"/></linearGradient>
+  </defs>
+  <rect x="8" y="8" width="112" height="112" rx="23.6" fill="url(#g1)"/>
+  <circle cx="64" cy="64" r="48" fill="url(#g2)" filter="url(#g3)"/>
+  <path d="M21.62 86.53A48 48 0 0 1 100.77 33.15A5.04 5.04 0 0 1 93.05 39.63L88.15 34.7L82.48 30.67L76.17 27.63L69.38 25.69L62.29 24.93L55.09 25.4L47.97 27.13L41.14 30.12L34.84 34.32L29.27 39.68L24.65 46.07L21.17 53.32L19.01 61.25L18.31 69.61L19.16 78.14L21.62 86.53z" fill="url(#g4)"/>
+  <rect x="33" y="27" width="54" height="72" rx="9" fill="url(#g5)" filter="url(#g6)"/>
+  <path d="M43 41h24" stroke="#e07a10" stroke-width="5" stroke-linecap="round"/>
+  <path d="M43 52h34" stroke="#e9bd86" stroke-width="5" stroke-linecap="round"/>
+  <path d="M43 63h30" stroke="#e9bd86" stroke-width="5" stroke-linecap="round"/>
+  <path d="M43 74h18" stroke="#e9bd86" stroke-width="5" stroke-linecap="round"/>
+  <g transform="translate(66 91) rotate(42)" filter="url(#g7)"><path d="M-6.500-13h13L1.500-1.500a1.700 1.700 0 0 1-3 0z" fill="#fff0d8"/><path d="M-2.700-4.500h5.400L1.500-1.500a1.700 1.700 0 0 1-3 0z" fill="#16233f"/><path d="M-6.500-13h13v-31h-13z" fill="url(#g8)"/><path d="M-6.500-44h13v-4a5 5 0 0 0-5-5h-3a5 5 0 0 0-5 5z" fill="#ff7d6b"/></g>
 </svg>
