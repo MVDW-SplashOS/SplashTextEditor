@@ -17,7 +17,7 @@ pub fn startup(app: &adw::Application) {
     glib::set_application_name("Text Editor");
     sourceview::init();
     ui::style(include_str!("style.css"));
-    ui::about(app, APP_ID, "Text Editor");
+    ui::about!(app, APP_ID, "Text Editor");
     let a = app.clone();
     // through the window, which keeps the session
     ui::action(app, app, "app", "quit", &["<Control>q"], move || a.windows().iter().for_each(|w| w.close()));

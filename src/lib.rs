@@ -3,6 +3,7 @@ pub mod page;
 pub mod search;
 pub mod session;
 pub mod text;
-pub mod ui;
+
+pub use splash_ui as ui;
 
 pub const APP_ID: &str = "com.splashos.TextEditor";
