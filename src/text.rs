@@ -71,7 +71,8 @@ pub fn encode(text: &str, f: Format) -> Option<Vec<u8>> {
         t.push('\n');
     }
     if f.crlf {
-        t = t.replace('\n', "\r\n");
+        // pasted text may have them already
+        t = t.replace("\r\n", "\n").replace('\n', "\r\n");
     }
     Some(match f.charset {
         Charset::Utf8 => t.into_bytes(),
@@ -117,6 +118,14 @@ mod tests {
         assert_eq!(decode(b"\x7fELF\0\0"), Err(Binary));
         assert_eq!(decode(&[0xff, 0xfe, 0]), Err(Binary));
         assert_eq!(encode("😀", Format { charset: Charset::Windows1252, ..Default::default() }), None);
+    }
+
+    #[test]
+    fn pasted_windows_lines() {
+        // text from elsewhere brings its own line ends into a CRLF file
+        let (text, f) = decode(b"a\r\nb\r\n").unwrap();
+        assert!(f.crlf);
+        assert_eq!(encode(&(text + "\nc\r\nd"), f).unwrap(), b"a\r\nb\r\nc\r\nd\r\n");
     }
 
     #[test]
